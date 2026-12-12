@@ -1,0 +1,439 @@
+/* HOMEPAGE */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #000000;
+            color:#ebead3;
+            font-family: "DM Sans", sans-serif;
+            min-height: 100vh;
+            padding-top: 30px;
+        }
+
+        /* HEADER */
+
+        .site-header {
+            
+           position: fixed;
+           top: 0;
+           left: 0;
+           width: 100%;
+           height: 70px;
+           background-color: black;
+           z-index: 1000;
+           display: flex;
+           align-items: center;
+           justify-content: center;
+           box-sizing: border-box;
+
+        }
+
+        .navigation {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            gap: 40px;
+        }
+
+        .navigation a {
+            color: #ebead3;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            transition: opacity 0.2s ease;
+            align-items: center;
+        }
+
+        .navigation a:hover {
+            color: #8a84bf;
+
+        }
+
+
+        /* MAIN CONTENT */
+
+        .main-content {
+            width: 100%;
+            min-height: calc(100vh - 75px);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 30px 5%  30px;
+        }
+
+
+        /* NAME ALESSIA */
+
+        .name {
+            font-size: clamp(48px, 9vw, 120px);
+            font-weight: 700;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: -0.07em;
+            line-height: 1;
+            margin-bottom: 40px;
+            margin-top: 60px;
+            padding: 30px; 
+        }
+
+
+        /* ILLUSTRATION GALLERY */
+
+        .illustrations {
+            width: 100%;
+            max-width: 1100px;
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 18px;
+            padding: 30px 30px
+        }
+
+        .illustration {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            overflow: hidden;
+            border-radius: 30px;
+        }
+
+        .illustration img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 30px;
+        }
+
+
+        /* JOB TITLE */
+
+        .job-title {
+            margin-top: 45px;
+            text-align: center;
+            font-size: clamp(13px, 2vw, 19px);
+            font-weight: 500;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            line-height: 1.6;
+        }
+
+
+
+        /* FOOTER */
+
+        .footer {
+            padding: 20px;
+            text-align: center;
+            color: #888888;
+            font-size: 10px;
+            letter-spacing: 0.1em;
+        }
+
+
+        /* TABLETS */
+
+        @media (max-width: 768px) {
+
+            .main-content {
+                padding: 70px 6% 60px;
+            }
+
+            .name {
+                margin-bottom: 35px;
+            }
+
+            .illustrations {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 14px;
+                max-width: 550px;
+            }
+
+            .job-title {
+                margin-top: 30px;
+                letter-spacing: 0.14em;
+            }
+
+        }
+
+
+        /* MOBILE PHONES */
+
+        @media (max-width: 480px) {
+
+            .site-header {
+                padding: 24px 15px;
+            }
+
+            .navigation {
+                gap: 30px;
+            }
+
+            .navigation a {
+                font-size: 11px;
+            }
+
+            .main-content {
+                padding: 65px 20px 45px;
+            }
+
+            .name {
+                font-size: clamp(38px, 11vw, 54px);
+                margin-bottom: 45px;
+            }
+
+            .illustrations {
+                gap: 10px;
+            }
+
+            .job-title {
+                font-size: 12px;
+                letter-spacing: 0.1em;
+                margin-top: 25px;
+                margin-bottom: 300px;
+            }
+        }
+
+        /* PROJECT SECTION */
+        .projects {
+            max-width: 1400px;
+            margin: 0 auto;
+            
+        }
+
+        .projects h2 {
+            text-align: center;
+            font-size: 52px;
+            font-weight: 700;
+            letter-spacing: -1px;
+            margin-bottom:25px;
+            margin-top: 25px;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 20px;
+            width: 100%;
+            max-width: 1000px;
+            margin-left: auto;
+            margin-right: auto;
+            padding: 40px 40px 40px;
+    
+        }
+
+        .project-item img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 5/3;
+            object-fit: cover;
+            transition: opacity 0.2s ease;
+            align-items: center;
+            border-radius: 30px;
+        }
+
+        .project-item:hover img {
+            opacity: 0.75;
+        }
+
+        /* TABLET */
+
+        @media (max-width: 500px) {
+            .projects {
+                padding: 300px 20px 0;
+            }
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 500px) {
+            .projects {
+                padding: 300px 20px 0;
+            }
+
+            .projects-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 15px;
+            }
+
+            .projects h2 {
+                font-size: 28px;
+                margin-bottom: 40px;
+            }
+
+        }
+
+
+        /* HORIZONTAL LINE */
+
+        .horizontal-line {
+            width: 100%;
+            max-width: 4000px;
+            margin: 60px auto 0;
+            border: none;
+            border-top: 1px solid #faf5f5;
+        }
+    
+
+
+/*MODULO - CONTACT FORM*/
+
+#modulo textarea.form-control {
+    background-color:  #ebead3;
+    color: #000000;
+    border: 1px solid #8a84bf;
+    border-radius: 10px;
+}
+
+#modulo input.form-control {
+    background-color:  #ebead3;
+    color: #000000;
+    border: 1px solid #8a84bf;
+    border-radius: 10px;
+}
+
+#modulo .titles
+{
+    margin-bottom: 24px;
+    padding: 12px
+
+}
+
+#modulo .name {
+    margin-bottom: 30px !important;
+}
+
+    #modulo .email {
+    display: block;
+    margin-bottom: 15px;
+    margin-top: 15px;
+}
+#modulo .messaggio {
+    display: block;
+    margin-bottom: 15px;
+}
+
+  .button-container {
+     background-color: #8a84bf;
+    color: #ebead3;
+    border: none;
+    border-radius: 10px;
+    width: 160px;
+    height: 45px;
+    padding: 12px 20px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 24px;
+    text-align: center;
+    white-space: nowrap;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+}
+
+        /* FOOTER */
+
+        .footer {
+            border-top: 1px solid #333;
+            padding: 35px 40px 25px;
+            margin-top: 100px;
+            text-align: center;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 35px;
+            flex-wrap: wrap;
+            color: #ebead3;
+            font-size: 14px;
+            transition: opacity 0.2s ease;
+        }
+
+        .footer-links a:hover {
+            opacity: 0.6;
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 500px) {
+            .footer {
+                padding: 30px 20px 20px;
+            }
+
+            .footer-links {
+                gap: 20px;
+            }
+
+            .spacer {
+                height: 600px;
+            }
+        }
+
+        /* CV PAGE */
+
+    body {
+            background-color: black;
+            color: #ebead3;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        header a {
+            color: #ebead3;
+            text-decoration: none;
+            margin: 0px;
+            font-size: 16px;
+            text-transform: uppercase;
+            hover:#8a84bf
+        }
+
+        h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 32px;
+            margin-top: 40px;
+            padding-bottom: 10px;
+            color:#ebead3
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        .cv {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .cv-item {
+            margin-bottom: 25px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 80px;
+            color: #888;
+            font-size: 12px;
+        }
