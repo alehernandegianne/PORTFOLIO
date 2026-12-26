@@ -31,21 +31,7 @@ body {
 
 /* NAVIGATION */
 .site-header nav ul {
-    display: flex;
-    align-items: center;
-    gap: 30px;
-    list-style: none;
-    margin: 0;
-    padding: 0;
-}
-
-.site-header nav a {
-    color: #ebead3;
-    text-decoration: none;
-    font-size: 16px;
-}
-.site-header .navigation {
- color: #ebead3;
+   color: #ebead3;
   text-decoration: none;
   font-size: 14px;
   font-weight: 500;
@@ -53,6 +39,12 @@ body {
   letter-spacing: 0.12em;
   transition: opacity 0.2s ease;
   align-items: center;
+}
+
+.site-header nav a {
+    color: #ebead3;
+    text-decoration: none;
+    font-size: 16px;
 }
 
 .site-header .navigation a:hover {
