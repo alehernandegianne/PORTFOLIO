@@ -24,7 +24,7 @@ header.site-header {
     left: 0 !important;
     width: 100% !important;
     height: 70px !important;
-    background: red !important;
+    background: #000000;
     z-index: 99999 !important;
     display: flex !important;
     align-items: center !important;
@@ -49,7 +49,7 @@ header.site-header ul {
 }
 
 header.site-header a {
-    color: white !important;
+    color:#ebead3 !important;
     text-decoration: none !important;
 }
 
