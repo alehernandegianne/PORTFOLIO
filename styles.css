@@ -28,15 +28,24 @@ body {
   justify-content: center;
   box-sizing: border-box;
 }
-.site-header .navigation {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  gap: 40px;
+
+/* NAVIGATION */
+.site-header nav ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
 }
-.site-header .navigation a {
-  color: #ebead3;
+
+.site-header nav a {
+    color: #ebead3;
+    text-decoration: none;
+    font-size: 16px;
+}
+.site-header .navigation {
+ color: #ebead3;
   text-decoration: none;
   font-size: 14px;
   font-weight: 500;
@@ -45,6 +54,7 @@ body {
   transition: opacity 0.2s ease;
   align-items: center;
 }
+
 .site-header .navigation a:hover {
   color: #8a84bf;
 }
