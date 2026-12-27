@@ -204,6 +204,38 @@ img {
   border-top: 1px solid #faf5f5;
 }
 
+/*PROJECTS OVERLAY*/
+
+css
+.overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 100000;
+    background: rgba(0, 0, 0, 0.96);
+
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+}
+
+.overlay.active {
+    display: flex;
+}
+
+.overlay img {
+    max-width: 80%;
+    max-height: 85vh;
+    object-fit: contain;
+}
+
+.close-btn {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+}
+
 /* CONTACT FORM */
 
 #modulo {
