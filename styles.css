@@ -203,50 +203,93 @@ img {
   border: none;
   border-top: 1px solid #faf5f5;
 }
-/*CONTACT FORM*/
-#modulo textarea.form-control,
-#modulo input.form-control {
+
+/* CONTACT FORM */
+
+#modulo {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+#modulo .Titles {
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+#modulo .Name,
+#modulo .email,
+#modulo .messaggio {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+#modulo label {
+    color: var(--color-text);
+    font-size: 14px;
+}
+
+#modulo .form-input {
+    width: 100%;
+    padding: 12px;
     background-color: var(--color-text);
     color: var(--color-bg);
     border: 1px solid var(--color-accent);
     border-radius: 10px;
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
 }
 
-#modulo .Titles {
-  margin-bottom: 24px;
-  padding: 12px;
+#modulo textarea.form-input {
+    min-height: 120px;
+    resize: vertical;
 }
-#modulo .Name {
-  margin-bottom: 30px !important;
+
+/* BUTTON */
+
+#modulo button {
+    background-color: var(--color-accent);
+    color: var(--color-bg);
+    border: none;
+    border-radius: 10px;
+    padding: 12px 24px;
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
 }
-#modulo .email {
-  display: block;
-  margin-bottom: 15px;
-  margin-top: 15px;
+
+#modulo button:hover {
+    opacity: 0.8;
 }
-#modulo .messaggio {
-  display: block;
-  margin-bottom: 15px;
+
+#modulo button:focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 3px;
 }
-/*BUTTON*/
+
 .button-container {
     background-color: var(--color-accent);
     color: var(--color-text);
-  border: none;
-  border-radius: 10px;
-  width: 160px;
-  height: 45px;
-  padding: 12px 20px;
-  font-family: "DM Sans", sans-serif;
-  font-size: 24px;
-  text-align: center;
-  white-space: nowrap;
-  display: inline-flex;
-  justify-content: center;
-  align-items: center;
-  cursor: pointer;
-  transition: opacity 0.3s ease;
+    border: none;
+    border-radius: 10px;
+    width: 160px;
+    height: 45px;
+    padding: 12px 20px;
+    font-family: "DM Sans", sans-serif;
+    font-size: 24px;
+    text-align: center;
+    white-space: nowrap;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
 }
+
 /*FOOTER*/
 .footer {
   border-top: 1px solid #333;
@@ -318,15 +361,17 @@ img {
   .illustrations {
     gap: 10px;
   }
+
   .job-title {
     font-size: 12px;
     letter-spacing: 0.1em;
     margin-top: 25px;
-    margin-bottom: 300px;
-  }
-  .projects {
-    padding: 300px 20px 0;
-  }
+    margin-bottom: 50px;
+}
+
+.projects {
+    padding: 50px 20px 0;
+}
   .projects h2 {
     font-size: 28px;
     margin-bottom: 40px;
