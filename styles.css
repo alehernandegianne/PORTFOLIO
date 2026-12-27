@@ -1,6 +1,24 @@
 /*ALESSIA GIA. - PORTFOLIO*/
-/* VARIABLES */
+
+:root {
+    --color-bg: #000000;
+    --color-text: #ebead3;
+    --color-accent: #8a84bf;
+}
+
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 2px;
+    border-radius: 4px;
+}
+
 /*GENERAL SETTINGS*/
+
+
 * {
   box-sizing: border-box;
 }
@@ -8,8 +26,8 @@ html {
   scroll-behavior: smooth;
 }
 body {
-  background-color: #000000;
-  color: #ebead3;
+background-color: var(--color-bg);
+  color: var(--color-text);
   font-family: "DM Sans", sans-serif;
   min-height: 100vh;
   padding-top: 30px;
@@ -24,7 +42,7 @@ header.site-header {
     left: 0 !important;
     width: 100% !important;
     height: 70px !important;
-    background: #000000;
+    background-color: var(--color-bg);
     z-index: 99999 !important;
     display: flex !important;
     align-items: center !important;
@@ -49,7 +67,7 @@ header.site-header ul {
 }
 
 header.site-header a {
-    color:#ebead3 !important;
+    color: var(--color-text) !important;
     text-decoration: none !important;
 }
 
@@ -59,13 +77,13 @@ header.site-header a {
 }
 
 .site-header nav ul li a {
-    color: #d1d0d0;
+    color: var(--color-text);
     text-decoration: none;
     font-size: 16px;
 }
 
 .site-header .navigation a:hover {
-  color: #8a84bf;
+  color: var(--color-accent);
 }
 
 
@@ -188,11 +206,12 @@ img {
 /*CONTACT FORM*/
 #modulo textarea.form-control,
 #modulo input.form-control {
-  background-color: #ebead3;
-  color: #000000;
-  border: 1px solid #8a84bf;
-  border-radius: 10px;
+    background-color: var(--color-text);
+    color: var(--color-bg);
+    border: 1px solid var(--color-accent);
+    border-radius: 10px;
 }
+
 #modulo .Titles {
   margin-bottom: 24px;
   padding: 12px;
@@ -211,8 +230,8 @@ img {
 }
 /*BUTTON*/
 .button-container {
-  background-color: #8a84bf;
-  color: #ebead3;
+    background-color: var(--color-accent);
+    color: var(--color-text);
   border: none;
   border-radius: 10px;
   width: 160px;
@@ -234,7 +253,7 @@ img {
   padding: 35px 40px 25px;
   margin-top: 100px;
   text-align: center;
-  color: #888888;
+  color: var(--color-text);
   font-size: 10px;
   letter-spacing: 0.1em;
 }
@@ -244,7 +263,7 @@ img {
   align-items: center;
   gap: 35px;
   flex-wrap: wrap;
-  color: #ebead3;
+      color: var(--color-text);
   font-size: 14px;
   transition: opacity 0.2s ease;
 }
