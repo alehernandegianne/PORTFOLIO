@@ -82,10 +82,9 @@ header.site-header a {
     font-size: 16px;
 }
 
-.site-header .navigation a:hover {
-  color: var(--color-accent);
+.site-header nav ul li a:hover {
+    color: var(--color-accent);
 }
-
 
 
 /*MAIN CONTENT*/
@@ -152,6 +151,7 @@ img {
   text-transform: uppercase;
   line-height: 1.6;
 }
+
 /*PROJECT SECTION*/
 
 img {
@@ -167,7 +167,7 @@ img {
 }
 .projects h2 {
   text-align: center;
-  font-size: 52px;
+  font-size: clamp(28px, 6vw, 52px);
   font-weight: 700;
   letter-spacing: -1px;
   margin-bottom: 25px;
@@ -271,24 +271,6 @@ img {
     outline-offset: 3px;
 }
 
-.button-container {
-    background-color: var(--color-accent);
-    color: var(--color-text);
-    border: none;
-    border-radius: 10px;
-    width: 160px;
-    height: 45px;
-    padding: 12px 20px;
-    font-family: "DM Sans", sans-serif;
-    font-size: 24px;
-    text-align: center;
-    white-space: nowrap;
-    display: inline-flex;
-    justify-content: center;
-    align-items: center;
-    cursor: pointer;
-    transition: opacity 0.3s ease;
-}
 
 /*FOOTER*/
 .footer {
@@ -300,6 +282,7 @@ img {
   font-size: 10px;
   letter-spacing: 0.1em;
 }
+
 .footer .footer-links {
   display: flex;
   justify-content: center;
