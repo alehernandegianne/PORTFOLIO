@@ -105,7 +105,7 @@
             <div class="projects-grid">
 
                 <a class="project-item">
-                    <img src="img/kinder.webp" alt="Brand identity project" loading="lazy>
+                    <img src="img/kinder.webp" alt="Brand identity project for be kinder" loading="lazy>
                 </a>
 
                 <a  class="project-item">
@@ -113,11 +113,35 @@
                 </a>
 
                 <a class="project-item">
-                    <img src="img/pof.webp" alt= "Graphic Design project" loading="lazy>
+                    <img src="img/pof.webp" alt= "Graphic Design project for Plany of Food" loading="lazy>
                 </a>
                 </div>
  </section>
 
+        <!--PROJECTS PRESENTATIONS-->
+
+       <div class="project-item" onclick="openProject('kinder')">
+    <img src="img/kinder.webp" alt="Be Kinder brand identity project">
+       </div>
+
+        <!-- OVERLAY -->
+<div id="project-overlay" class="overlay">
+
+    <button onclick="closeProject()" class="close-btn">
+        &times;
+    </button>
+
+    <button onclick="changeSlide(-1)">&#10094;</button>
+
+    <img id="project-slide" src="" alt="Project presentation slide">
+
+    <button onclick="changeSlide(1)">&#10095;</button>
+
+    <p id="slide-counter"></p>
+
+</div>
+
+    <!--HORIZONTAL LINE-->
 
         <hr class="horizontal-line">
              <div>
@@ -132,8 +156,7 @@
                 class="Titles">
                  <h3>Any ideas for a new project?</h3>
                  <h3>Fill the form and tell me more!</h3>
-                 </div>
-
+                 </div>      
           <div class="Name">
     <label for="name" class="form-label">Your name</label>
     <input type="text" class="form-input" id="name" name="name" placeholder="e.g. Alessia">
