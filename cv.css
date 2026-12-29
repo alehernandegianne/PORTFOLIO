@@ -13,8 +13,6 @@ a:focus-visible {
     outline-offset: 4px;
 }
 
-
-
      /* HEADER */
 header.site-header {
     position: fixed !important;
