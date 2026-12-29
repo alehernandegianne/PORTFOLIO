@@ -408,3 +408,15 @@ css
     margin: 0;
   }
 }
+
+
+/* ACCESSIBILITY - VISIBLE FOCUS */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #8a84bf;
+    outline-offset: 2px;
+    border-radius: 4px;
+}
