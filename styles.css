@@ -5,7 +5,9 @@
     --color-text: #ebead3;
     --color-accent: #8a84bf;
 }
+ 
 
+/* ACCESSIBILITY - VISIBLE FOCUS */
 
 a:focus-visible,
 button:focus-visible,
@@ -154,12 +156,6 @@ img {
 
 /*PROJECT SECTION*/
 
-img {
-  max-width: 100%;
-  height: auto;
-  display: block;
-}
-
 .projects {
   max-width: 1400px;
    margin-top: 30px;
@@ -206,7 +202,6 @@ img {
 
 /*PROJECTS OVERLAY*/
 
-css
 .overlay {
     display: none;
     position: fixed;
@@ -324,9 +319,10 @@ css
       color: var(--color-text);
   font-size: 14px;
   transition: opacity 0.2s ease;
-  color: var(--color-text)
+  color: var(--color-text);
   
 }
+
 .footer .footer-links a:hover {
   opacity: 0.6;
 }
@@ -409,14 +405,3 @@ css
   }
 }
 
-
-/* ACCESSIBILITY - VISIBLE FOCUS */
-
-a:focus-visible,
-button:focus-visible,
-input:focus-visible,
-textarea:focus-visible {
-    outline: 3px solid #8a84bf;
-    outline-offset: 2px;
-    border-radius: 4px;
-}
