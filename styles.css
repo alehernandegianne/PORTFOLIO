@@ -187,10 +187,8 @@ img {
   transition: opacity 0.2s ease;
   align-items: center;
   border-radius: 30px;
-}
-.projects .projects-grid .project-item:hover img {
-  opacity: 0.75;
-}
+
+
 /*HORIZONTAL LINE*/
 .horizontal-line {
   width: 100%;
@@ -268,10 +266,13 @@ img {
     border-radius: 10px;
     font-family: "DM Sans", sans-serif;
     font-size: 14px;
+    box-sizing: border-box;
+
 }
 
 #modulo textarea.form-input {
-    min-height: 120px;
+    min-height: 150px;
+    height: auto;
     resize: vertical;
 }
 
@@ -353,6 +354,8 @@ img {
     letter-spacing: 0.14em;
   }
 }
+
+
 /* MOBILE RESPONSIVE= */
 @media (max-width: 500px) {
   .site-header {
@@ -368,7 +371,7 @@ img {
     padding: 65px 20px 45px;
   }
   .name {
-    font-size: clamp(38px, 11vw, 54px);
+    font-size: clamp (38px, 11vw, 54px);
     margin-bottom: 45px;
   }
   .illustrations {
@@ -399,9 +402,10 @@ img {
   .footer .footer-links {
     gap: 20px;
   }
+
   .spacer {
     height: 80px;
     margin: 0;
-  }
 }
+
 
