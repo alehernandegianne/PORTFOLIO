@@ -434,3 +434,37 @@ form {
 }
 
 
+
+/* FIX NAME FIELD */
+
+#modulo .Name {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    text-align: left;
+    margin: 0;
+    gap: 8px;
+}
+
+#modulo .Name .form-label {
+    display: block;
+    width: 100%;
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--color-text);
+    text-align: left;
+}
+
+#modulo .Name .form-input {
+    width: 100%;
+    margin: 0;
+}#modulo {
+    gap: 20px;
+}
+
+#modulo .email,
+#modulo .messaggio {
+    margin: 0;
+}
